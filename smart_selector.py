@@ -10,7 +10,7 @@ from tc_generator_00 import TCGenerator
 INF=10**9
 
 def func(arr:list[int], target:int)->list[int]:
-    arr.sort()
+    arr.sort(reverse=False)
     n=len(arr)
     if n<=30 or (n<=40 and target>=1e5):
         print('using bitmask')
